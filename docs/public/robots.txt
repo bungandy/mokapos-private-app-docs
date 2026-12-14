@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bungandy.github.io/mokapos-private-app-docs/sitemap.xml

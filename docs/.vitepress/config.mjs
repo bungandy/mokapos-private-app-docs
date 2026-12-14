@@ -1,4 +1,5 @@
 export default {
+  base: '/mokapos-private-app-docs/',
   title: 'Moka Private App',
   description: 'Create and use a Private App (API integration) on the Moka Developer Platform',
   themeConfig: {

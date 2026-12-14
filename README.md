@@ -1,6 +1,6 @@
-# Moka Private App Docs
+# MokaPOS Private App Docs
 
-Documentation for creating and integrating a Moka private app (create app, authorize, token, call API), built with [VitePress](https://vitepress.dev).
+Documentation for creating and integrating a MokaPOS private app (create app, authorize, token, call API), built with [VitePress](https://vitepress.dev).
 
 ## Development
 
